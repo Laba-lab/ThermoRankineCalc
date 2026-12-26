@@ -2,7 +2,7 @@
 
 Rankine cycle calculator for water and steam (desktop program for Windows, macOS and Linux).
 
-Part of the **ThermoCalc** family of thermodynamic calculators by Josip Labetic: process calculator, ideal-gas cycles, Rankine and refrigeration. A browser version of this calculator (Rankine calculator) is in the ThermoCalc web app: https://YOUR-APP-NAME.streamlit.app (replace with your address).
+Part of the **ThermoCalc** family of thermodynamic calculators by Josip Labetic: process calculator, ideal-gas cycles, Rankine and refrigeration. A browser version of this calculator (Rankine calculator) is in the ThermoCalc web app: https://thermocalc-lab.streamlit.app
 
 ## Download
 
